@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    background-color: aliceblue;
+
+} 
+
+.container{
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    width: 80%;
+    max-width: 600px
+}
+
+input{
+    width: 80%;
+    height: 30px;
+    border: 2px solid black;
+    
+}
